@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:19:28.399Z",
+  "updatedAt": "2026-12-01T02:01:03.958Z",
   "workingDomain": "https://taraftarium1091.xyz",
   "count": 26,
   "streams": [
@@ -27,6 +27,10 @@
     {
       "name": "b5",
       "url": "https://g1b.d72577a9dd0ec74.cfd/b5/mono.m3u8"
+    },
+    {
+      "name": "bm1",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/bm1/mono.m3u8"
     },
     {
       "name": "ss",
@@ -89,10 +93,6 @@
       "url": "https://g1b.d72577a9dd0ec74.cfd/tv85/mono.m3u8"
     },
     {
-      "name": "ex1",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ex1/mono.m3u8"
-    },
-    {
       "name": "ex2",
       "url": "https://g1b.d72577a9dd0ec74.cfd/ex2/mono.m3u8"
     },
@@ -101,12 +101,12 @@
       "url": "https://g1b.d72577a9dd0ec74.cfd/ex3/mono.m3u8"
     },
     {
-      "name": "ex4",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ex4/mono.m3u8"
+      "name": "eu1",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/eu1/mono.m3u8"
     },
     {
-      "name": "ex5",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ex5/mono.m3u8"
+      "name": "eu2",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/eu2/mono.m3u8"
     }
   ]
 }
