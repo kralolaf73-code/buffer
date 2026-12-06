@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:43:49.035Z",
+  "updatedAt": "2026-12-06T07:29:40.555Z",
   "workingDomain": "https://taraftarium1093.xyz",
-  "count": 20,
+  "count": 23,
   "streams": [
     {
       "name": "patron",
@@ -57,6 +57,14 @@
       "url": "https://g1b.d72577a9dd0ec74.cfd/t4/mono.m3u8"
     },
     {
+      "name": "smarts",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/smarts/mono.m3u8"
+    },
+    {
+      "name": "sms2",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/sms2/mono.m3u8"
+    },
+    {
       "name": "trtspor",
       "url": "https://g1b.d72577a9dd0ec74.cfd/trtspor/mono.m3u8"
     },
@@ -83,6 +91,10 @@
     {
       "name": "tv85",
       "url": "https://g1b.d72577a9dd0ec74.cfd/tv85/mono.m3u8"
+    },
+    {
+      "name": "ex1",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/ex1/mono.m3u8"
     }
   ]
 }
