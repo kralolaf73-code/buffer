@@ -1,28 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:29:36.377Z",
+  "updatedAt": "2026-12-08T01:58:26.557Z",
   "workingDomain": "https://taraftarium1093.xyz",
-  "count": 18,
+  "count": 17,
   "streams": [
     {
       "name": "patron",
       "url": "https://g1b.d72577a9dd0ec74.cfd/patron/mono.m3u8"
     },
     {
+      "name": "zirve",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/zirve/mono/mono.m3u8"
+    },
+    {
       "name": "b2",
       "url": "https://g1b.d72577a9dd0ec74.cfd/b2/mono.m3u8"
     },
     {
+      "name": "b3",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/b3/mono.m3u8"
+    },
+    {
+      "name": "b4",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/b4/mono.m3u8"
+    },
+    {
+      "name": "b5",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/b5/mono.m3u8"
+    },
+    {
       "name": "bm1",
       "url": "https://g1b.d72577a9dd0ec74.cfd/bm1/mono.m3u8"
-    },
-    {
-      "name": "ss",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ss/mono.m3u8"
-    },
-    {
-      "name": "ss2",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ss2/mono.m3u8"
     },
     {
       "name": "t1",
@@ -35,6 +43,10 @@
     {
       "name": "t3",
       "url": "https://g1b.d72577a9dd0ec74.cfd/t3/mono.m3u8"
+    },
+    {
+      "name": "t4",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/t4/mono.m3u8"
     },
     {
       "name": "smarts",
@@ -59,22 +71,6 @@
     {
       "name": "as",
       "url": "https://g1b.d72577a9dd0ec74.cfd/as/mono.m3u8"
-    },
-    {
-      "name": "ex7",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ex7/mono.m3u8"
-    },
-    {
-      "name": "ex8",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/ex8/mono.m3u8"
-    },
-    {
-      "name": "eu1",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/eu1/mono.m3u8"
-    },
-    {
-      "name": "eu2",
-      "url": "https://g1b.d72577a9dd0ec74.cfd/eu2/mono.m3u8"
     }
   ]
 }
