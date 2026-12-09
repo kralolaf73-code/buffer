@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:22:52.040Z",
+  "updatedAt": "2026-12-09T11:18:48.065Z",
   "workingDomain": "https://taraftarium1093.xyz",
-  "count": 22,
+  "count": 24,
   "streams": [
     {
       "name": "patron",
@@ -91,6 +91,14 @@
     {
       "name": "ex3",
       "url": "https://g1b.d72577a9dd0ec74.cfd/ex3/mono.m3u8"
+    },
+    {
+      "name": "ex4",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/ex4/mono.m3u8"
+    },
+    {
+      "name": "ex5",
+      "url": "https://g1b.d72577a9dd0ec74.cfd/ex5/mono.m3u8"
     }
   ]
 }
